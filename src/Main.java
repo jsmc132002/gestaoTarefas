@@ -12,7 +12,7 @@ public class Main {
     public static void main(String[] args) throws Exception {
         TaskRepository repo = new InMemoryTaskRepository();
         TaskService service = new TaskService(repo, Clock.systemDefaultZone());
-
+        System.out.println(LocalDate.now());
         Scanner sc = new Scanner(System.in);
 
         while(true){
